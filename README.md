@@ -17,8 +17,8 @@ curl -fsSL https://raw.githubusercontent.com/kbdevs/re-arc-releases/main/install
 
 ## Auto-Updates
 
-- Starting with **build 97**, **ReArcReal** checks this repository's [`latest.json`](https://github.com/kbdevs/re-arc-releases/releases/latest/download/latest.json) feed automatically in the background (and on demand via **Arc → Check for Updates…**), verifies SHA-256 + bundle signature, swaps the app in place, and relaunches cleanly.
-- If you installed **build 96** (initial release), re-run the 1-line command above once build 97 is published to pick up in-app auto-updates.
+- **Build 97+** checks this repository's [`latest.json`](https://github.com/kbdevs/re-arc-releases/releases/latest/download/latest.json) feed automatically in the background (and on demand via **Arc → Check for Updates…**), verifies SHA-256 + bundle signature, swaps the app in place, and relaunches cleanly.
+- If you installed **build 96**, re-run the 1-line command above to upgrade to build 97+ and pick up in-app auto-updates.
 
 ## Manual DMG Install
 
